@@ -1,0 +1,6 @@
+# Local trip data
+/master*.csv
+/master*.xlsx
+
+# Local Frost API credential
+/frost_client_id.txt
